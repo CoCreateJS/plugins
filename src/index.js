@@ -1,5 +1,5 @@
 import Observer from '@cocreate/observer';
-import { astAsync } from '@cocreate/utils';
+import { astAsync } from '@cocreate/ast/client';
 
 const scriptCache = new Map();
 const pendingElements = new WeakSet();

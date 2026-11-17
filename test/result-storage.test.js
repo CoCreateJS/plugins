@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import test from 'node:test';
-import { astAsync } from '@cocreate/utils';
+import { astAsync } from '@cocreate/ast/client';
 
 const code = fs.readFileSync(new URL('../src/index.js', import.meta.url), 'utf8')
     .replace(/^import .*;\r?\n/gm, '')
