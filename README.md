@@ -254,7 +254,7 @@ The attribute can contain an array. Each object is processed in order:
 
 ## AST Execution Model
 
-Each JSON configuration object is passed unchanged to `astAsync`, once, with
+Each JSON configuration object is passed unchanged to `evaluateAsync`, once, with
 the registered libraries and `$this` in its sandbox and the host element as
 `node`. The plugin loader does not wrap individual entries or rewrite ordinary
 keys into calls. Sibling entries share AST's evaluation scope, including values

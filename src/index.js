@@ -1,5 +1,5 @@
 import Observer from '@cocreate/observer';
-import { astAsync } from '@cocreate/ast/client';
+import { evaluateAsync } from '@cocreate/evaluate';
 
 const scriptCache = new Map();
 const pendingElements = new WeakSet();
@@ -215,7 +215,7 @@ function getPluginNames(configBlock) {
 }
 
 /**
- * Parses element 'plugin' attribute, executes AST configuration via astAsync,
+ * Parses element 'plugin' attribute, executes AST configuration via evaluateAsync,
  * with result storage controlled explicitly by the AST configuration.
  * @param {Element} el - DOM element with plugin attribute
  * @private
@@ -273,7 +273,7 @@ async function initializePlugin(el, rawPluginAttr) {
 
             const scope = { ...libraries, $this: el };
 
-            await astAsync({
+            await evaluateAsync({
                 executeAST: configBlock,
                 sandbox: scope,
                 node: el

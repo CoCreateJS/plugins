@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import test from 'node:test';
-import { astAsync } from '@cocreate/ast/client';
+import { evaluateAsync } from '@cocreate/evaluate';
 
 const code = fs.readFileSync(new URL('../src/index.js', import.meta.url), 'utf8')
     .replace(/^import .*;\r?\n/gm, '')
@@ -15,10 +15,10 @@ class Element {
     }
 }
 
-function runtime(libraries, evaluate = astAsync) {
+function runtime(libraries, evaluate = evaluateAsync) {
     const errors = [];
     const context = {
-        astAsync: evaluate, Element,
+        evaluateAsync: evaluate, Element,
         window: { ...libraries, Object },
         console: { error: (...args) => errors.push(args), warn: (...args) => errors.push(args) }
     };
@@ -110,7 +110,7 @@ test('passes the entire unchanged configuration to AST once with the host and li
     const calls = [];
     const app = runtime({ ExamplePlugin }, async options => {
         calls.push(options);
-        return astAsync(options);
+        return evaluateAsync(options);
     });
     const el = new Element(config);
     await app.init(el);
@@ -162,7 +162,7 @@ test('concurrent initialization calls await the same pending setup', async () =>
         calls++;
         entered();
         await gate;
-        return astAsync(args);
+        return evaluateAsync(args);
     });
     const element = new Element('ExamplePlugin');
     const first = app.init(element);
