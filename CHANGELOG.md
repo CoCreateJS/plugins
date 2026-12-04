@@ -1,3 +1,18 @@
+# [3.0.0](https://github.com/CoCreateJS/plugins/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([123f30a](https://github.com/CoCreateJS/plugins/commit/123f30a92036166ed276a86255357ae47208e6ea))
+
+
+### Bug Fixes
+
+* replace astAsync with evaluateAsync in code and tests ([31e7bec](https://github.com/CoCreateJS/plugins/commit/31e7bec0fcd2d2f04fe0213926c519d0aca291b6))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/plugins/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
