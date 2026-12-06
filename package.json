@@ -1,7 +1,7 @@
 {
   "name": "@cocreate/plugins",
   "version": "3.0.0",
-  "description": "CoCreate plugins",
+  "description": "Declarative browser plugin loader for registering JavaScript and CSS resources, exposing plugin globals to CoCreate AST, and initializing configured plugin instances on elements.",
   "author": "CoCreate LLC",
   "license": "AGPL-3.0",
   "publishConfig": {
@@ -38,5 +38,17 @@
     "@cocreate/observer@1.19.0": true,
     "@cocreate/utils@1.52.0": true,
     "@cocreate/webpack@1.4.3": true
-  }
+  },
+  "keywords": [
+    "javascript",
+    "browser",
+    "plugins",
+    "plugin-loader",
+    "dynamic-import",
+    "css",
+    "ast",
+    "declarative",
+    "extensible",
+    "cocreatejs"
+  ]
 }
