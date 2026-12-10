@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/plugins/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **release:** load semantic release config as ESM ([50a91b5](https://github.com/CoCreateJS/plugins/commit/50a91b5b973b0182e8059566ae18e2c3343b5579))
+
 # [3.0.0](https://github.com/CoCreateJS/plugins/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
