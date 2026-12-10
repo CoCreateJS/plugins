@@ -28,16 +28,11 @@
   "main": "./src/index.js",
   "dependencies": {
     "@cocreate/evaluate": "^2.0.0",
-    "@cocreate/observer": "^2.0.2",
-    "@cocreate/utils": "^2.0.3"
+    "@cocreate/observer": "^3.0.0",
+    "@cocreate/utils": "^3.0.0"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^2.0.2"
-  },
-  "allowScripts": {
-    "@cocreate/observer@1.19.0": true,
-    "@cocreate/utils@1.52.0": true,
-    "@cocreate/webpack@1.4.3": true
+    "@cocreate/webpack": "^3.0.0"
   },
   "keywords": [
     "javascript",
