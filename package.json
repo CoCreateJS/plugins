@@ -1,7 +1,7 @@
 {
   "name": "@cocreate/plugins",
   "version": "3.0.1",
-  "description": "CoCreate plugins",
+  "description": "Declarative browser plugin loader for registering JavaScript and CSS resources, exposing plugin globals to CoCreate AST, and initializing configured plugin instances on elements.",
   "author": "CoCreate LLC",
   "license": "AGPL-3.0",
   "publishConfig": {
@@ -21,19 +21,31 @@
   },
   "homepage": "https://CoCreateJS.com/docs/plugins",
   "funding": {
-    "type": "GitHub Sponsors ❤",
+    "type": "GitHub Sponsors \u2764",
     "url": "https://github.com/sponsors/CoCreateJS"
   },
   "type": "module",
   "main": "./src/index.js",
   "dependencies": {
     "@cocreate/evaluate": "^2.0.0",
-    "@cocreate/observer": "^2.0.2",
-    "@cocreate/utils": "^2.0.3"
+    "@cocreate/observer": "^3.0.0",
+    "@cocreate/utils": "^3.0.0"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^2.0.2"
+    "@cocreate/webpack": "^3.0.0"
   },
+  "keywords": [
+    "javascript",
+    "browser",
+    "plugins",
+    "plugin-loader",
+    "dynamic-import",
+    "css",
+    "ast",
+    "declarative",
+    "extensible",
+    "cocreatejs"
+  ],
   "allowScripts": {
     "@cocreate/observer@1.19.0": true,
     "@cocreate/utils@1.52.0": true,
