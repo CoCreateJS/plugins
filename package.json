@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/plugins",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Declarative browser plugin loader for registering JavaScript and CSS resources, exposing plugin globals to CoCreate AST, and initializing configured plugin instances on elements.",
   "author": "CoCreate LLC",
   "license": "AGPL-3.0",
@@ -21,7 +21,7 @@
   },
   "homepage": "https://CoCreateJS.com/docs/plugins",
   "funding": {
-    "type": "GitHub Sponsors \u2764",
+    "type": "GitHub Sponsors ❤",
     "url": "https://github.com/sponsors/CoCreateJS"
   },
   "type": "module",
