@@ -29,7 +29,7 @@
   "dependencies": {
     "@cocreate/evaluate": "^2.0.2",
     "@cocreate/observer": "^3.0.2",
-    "@cocreate/utils": "^3.1.1"
+    "@cocreate/utils": "^3.2.0"
   },
   "devDependencies": {
     "@cocreate/webpack": "^3.0.2"
